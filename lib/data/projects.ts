@@ -15,6 +15,36 @@ export interface Project {
 export const projects: Project[] = [
     {
         id: 1,
+        slug: "assessly",
+        title: "Assessly",
+        description:
+            "A structured, role-based developer assessment platform built with Next.js App Router, TypeScript, TanStack Query, Zustand, and Stripe. Candidates take timed assessments, reviewers author & grade them, and admins oversee the whole lifecycle with full audit trails.",
+        image: "/portfolio/assessly.png",
+        type: "Personal Project",
+        tech: [
+            "Next.js",
+            "React.js",
+            "Express.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Prisma ORM",
+            "PostgreSQL",
+            "Redis",
+            "Stripe",
+            "TanStack Query",
+            "Zustand",
+            "Zod",
+            "Vercel",
+        ],
+        link: "https://assessly-pi.vercel.app",
+        github: "https://github.com/shantoopaul/assessly-frontend",
+        problems:
+            "One of the main challenges was designing a reliable role-based access control system that handled different permissions for candidates, reviewers, and administrators across frontend routes and backend APIs. Implementing timed assessments required careful handling of countdowns, submission deadlines, page refreshes, and time synchronization. Managing complex database relationships between users, assessments, questions, submissions, reviews, payments, and audit logs also required thoughtful schema design using Prisma and PostgreSQL. Integrating Stripe introduced additional complexity around payment confirmations, webhook events, and failed transactions. Another challenge was maintaining data consistency across different workflows while coordinating server-side data with TanStack Query and client-side state with Zustand. Implementing structured API validation, centralized error handling, audit trails, and efficient data caching also required careful consideration.",
+        futurePlans:
+            "Future improvements include introducing automated code evaluation through a secure execution environment with configurable test cases, supporting additional question types such as multiple-choice questions and practical assignments, and building detailed analytics dashboards for candidate performance and assessment statistics. I also plan to enhance assessment security through randomized questions, session monitoring, and suspicious activity detection. Other planned improvements include customizable grading rubrics, multi-reviewer evaluations, reusable question banks, automated email notifications, and background job processing using Redis-backed queues. Additionally, I aim to explore GitHub integration for candidate repository reviews and improve overall scalability through database optimization, caching, and more efficient background processing.",
+    },
+    {
+        id: 2,
         slug: "ticket-bounty",
         title: "Ticket Bounty",
         description:
@@ -41,7 +71,7 @@ export const projects: Project[] = [
             "Looking further ahead, I plan to integrate a real payment gateway to handle the actual distribution and escrow of the ticket bounties. Additionally, replacing standard server action re-validation with real-time database subscriptions (such as WebSockets) would greatly enhance the collaborative aspect of the platform, allowing users to see new comments and ticket status updates instantly without manual refreshing or polling.",
     },
     {
-        id: 2,
+        id: 3,
         slug: "newz",
         title: "Newz",
         description:
@@ -69,7 +99,7 @@ export const projects: Project[] = [
             'Looking ahead, I plan to introduce the "Family" subscription tier, allowing multiple users to share a single premium plan. I also aim to implement real-time notifications using WebSockets so users receive instant updates when their submitted articles are approved or declined by admins. Furthermore, adding a commenting system for articles and integrating social media sharing features would greatly enhance community engagement, while migrating the image hosting from a third-party API to a dedicated cloud storage bucket would improve asset management and load performance.',
     },
     {
-        id: 3,
+        id: 4,
         slug: "study-buddies",
         title: "Study Buddies",
         description:
@@ -96,7 +126,7 @@ export const projects: Project[] = [
             "Looking ahead, integrating real-time notifications for assignment submissions and grading updates would significantly enhance user engagement and collaboration. Replacing external URL inputs with a robust, built-in file upload system for assignment attachments and submissions would streamline the overall user experience. Furthermore, adding an analytics dashboard to track academic progress over time and implementing advanced pagination for the assignments list would improve both the platform's utility and its performance as the user base grows.",
     },
     {
-        id: 4,
+        id: 5,
         slug: "rock-paper-scissors",
         title: "Rock, Paper, Scissors",
         description:
